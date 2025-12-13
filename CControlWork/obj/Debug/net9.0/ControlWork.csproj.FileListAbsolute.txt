@@ -1,0 +1,14 @@
+C:\Users\Аделина\RiderProjects\ControlWork\ControlWork\bin\Debug\net9.0\ControlWork.exe
+C:\Users\Аделина\RiderProjects\ControlWork\ControlWork\bin\Debug\net9.0\ControlWork.deps.json
+C:\Users\Аделина\RiderProjects\ControlWork\ControlWork\bin\Debug\net9.0\ControlWork.runtimeconfig.json
+C:\Users\Аделина\RiderProjects\ControlWork\ControlWork\bin\Debug\net9.0\ControlWork.dll
+C:\Users\Аделина\RiderProjects\ControlWork\ControlWork\bin\Debug\net9.0\ControlWork.pdb
+C:\Users\Аделина\RiderProjects\ControlWork\ControlWork\obj\Debug\net9.0\ControlWork.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Аделина\RiderProjects\ControlWork\ControlWork\obj\Debug\net9.0\ControlWork.AssemblyInfoInputs.cache
+C:\Users\Аделина\RiderProjects\ControlWork\ControlWork\obj\Debug\net9.0\ControlWork.AssemblyInfo.cs
+C:\Users\Аделина\RiderProjects\ControlWork\ControlWork\obj\Debug\net9.0\ControlWork.csproj.CoreCompileInputs.cache
+C:\Users\Аделина\RiderProjects\ControlWork\ControlWork\obj\Debug\net9.0\ControlWork.dll
+C:\Users\Аделина\RiderProjects\ControlWork\ControlWork\obj\Debug\net9.0\refint\ControlWork.dll
+C:\Users\Аделина\RiderProjects\ControlWork\ControlWork\obj\Debug\net9.0\ControlWork.pdb
+C:\Users\Аделина\RiderProjects\ControlWork\ControlWork\obj\Debug\net9.0\ControlWork.genruntimeconfig.cache
+C:\Users\Аделина\RiderProjects\ControlWork\ControlWork\obj\Debug\net9.0\ref\ControlWork.dll
